@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Tailwind v4：把 dark: 变体改为 class 驱动，配合 html.dark 开关 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  margin: 0;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+

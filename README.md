@@ -1,5 +1,7 @@
 # ToBeBetter Demo
 
+vibe coding的第一个小项目 todolist的promax版
+
 在线预览（GitHub Pages）：`https://noobly0705.github.io/tobebetter-demo/`
 
 ## 本地运行
